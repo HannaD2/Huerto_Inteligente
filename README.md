@@ -32,14 +32,15 @@ Antes de empezar, asegúrate de tener instalado:
 ### 1. Clona el repositorio
 
 ```bash
-git clone https://github.com/luciachacon6445/Huerto-inteligente-.git
-cd Huerto-inteligente-
+git clone https://github.com/HannaD2/Huerto_Inteligente.git
+cd werto_ia
 ```
 
 ### 2. Crea entorno virtual e instalar dependencias
 
 ```bash
 python -m venv .venv
+.venv/Scripts/activate
 pip install -r ./requirements.txt
 ```
 
